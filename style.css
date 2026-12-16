@@ -1,6 +1,13 @@
+:root {
+  font-family: "Alice", serif;
+  line-height: 150%;
+  color: #573a37;
+}
+
 body {
-  background-image: url('assets/fundo.png');
-  background-size:cover;
+    background-image: url('assets/fundo.png');
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 #page {
@@ -13,6 +20,22 @@ margin: 48px auto;
 }
 
 img {
-  border-radius: 16px;
-  
+    display: block;
+    margin: 0 auto;
+    width: 90%;
+    border-radius: 16px;
+}
+
+h1 {
+  line-height: 150%;
+  font-size: 40px;
+
+}
+
+h2 {
+  font-size: 24px;
+}
+
+h1, h2 {
+  color: #291b1a;
 }
